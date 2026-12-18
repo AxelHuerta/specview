@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>specview</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="topbar">
+    <span class="brand">specview</span>
+    <span id="project"></span>
+    <span id="status" class="offline"></span>
+  </header>
+  <nav id="sidebar">
+    <a id="nav-kanban" href="#/kanban">Kanban</a>
+    <div id="tree"></div>
+  </nav>
+  <main id="main"></main>
+  <div id="panel" hidden>
+    <div id="backdrop"></div>
+    <aside class="panel"><div id="panel-body"></div></aside>
+  </div>
+  <dialog id="viewer" aria-label="Diagrama ampliado">
+    <div class="viewer-bar">
+      <button type="button" data-action="out" title="Alejar (-)">−</button>
+      <span id="viewer-level"></span>
+      <button type="button" data-action="in" title="Acercar (+)">+</button>
+      <button type="button" data-action="fit" title="Ajustar (0)">Ajustar</button>
+      <button type="button" data-action="close" title="Cerrar (Esc)">✕</button>
+    </div>
+    <div id="viewer-stage"></div>
+  </dialog>
+  <script src="vendor/marked.umd.js"></script>
+  <script src="vendor/highlight.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="vendor/mermaid.min.js"></script>
+  <script src="gherkin.js"></script>
+  <script src="viewer.js"></script>
+  <script src="render.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
